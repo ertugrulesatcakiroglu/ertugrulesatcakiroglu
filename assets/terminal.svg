@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="44" viewBox="0 0 720 44" role="img" aria-label="Terminal window">
+<style>
+.frame{fill:#ece8f5;stroke:#c3b9d1}.label{fill:#423550}
+@media(prefers-color-scheme:dark){.frame{fill:#21182c;stroke:#483758}.label{fill:#d7c8e8}}
+</style>
+<rect class="frame" x=".5" y=".5" width="719" height="43" rx="8"/>
+<path fill="#f46a68" d="M22 17h8v2h2v6h-2v2h-8v-2h-2v-6h2z"/>
+<path fill="#e7ac48" d="M42 17h8v2h2v6h-2v2h-8v-2h-2v-6h2z"/>
+<path fill="#69b98a" d="M62 17h8v2h2v6h-2v2h-8v-2h-2v-6h2z"/>
+<text class="label" x="90" y="27" font-family="monospace" font-size="14">~/portfolio</text>
+</svg>
