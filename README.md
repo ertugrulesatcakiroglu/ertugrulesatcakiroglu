@@ -5,7 +5,7 @@
 **Digital Designer & Developer** · Computer Science student at TU Dortmund  
 Dortmund, Germany
 
-<img src="./assets/terminal.svg" alt="Pixel art terminal window" width="100%" />
+<img src="https://skillicons.dev/icons?i=html,css,cpp" alt="HTML, CSS, and C++" width="150" />
 
 ## About Me
 
