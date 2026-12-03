@@ -22,16 +22,18 @@ I design and build web experiences with a focus on interaction, visual detail, a
 - 🟣 **Magnifie** — Collaborative web experiment. A pointer-controlled WebGL lens reveals color over a grayscale page. Built with HTML, CSS and JavaScript with no build step or runtime dependencies.
 - ◈ **[YEOSB Tech](https://yeosb.tech/)** — A website I built for YEOSB.
 - ✎ **[YEOSB Corporate Website](https://www.yeosb.org/)** — Content editing on the existing website.
-- ▣ **[Düsseldorf Consulting](https://www.xn--dsseldorfconsulting-59b.com/en/impressum.html)** — Corporate website work, including Düsseldorf Consulting 2099.
+- ▣ **[Düsseldorf Consulting](https://www.xn--dsseldorfconsulting-59b.com/en/impressum.html)** — Corporate website work.
+- ▣ **[Düsseldorf 2099](https://duesseldorf2099.com/)** — A website I built for Düsseldorf Consulting.
+- ◆ **[Nextren](https://nextren.net/)** — A website I built for Nextren.
 
 ### Other Website Work
 
 - ◇ **Çakıroğlu Partners**
 - ◇ **Tengri Anka**
 - ◇ **[Turka Organic](https://turka.organic/)**
-- ◇ **Hamza Furkan Bakiler**
-- ◇ **Cankollar Mercedes**
-- ◇ **Zukunft Edu**
+- ◇ **[Hamza Furkan Bakiler](https://hamzafurkanbakiler.com/)**
+- ◇ **[Cankollar Mercedes](https://cankollar.com/)**
+- ◇ **[Zukunft Edu](https://zukunftedu.com/)**
 
 ## Contact
 
