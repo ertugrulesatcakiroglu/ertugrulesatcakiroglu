@@ -1,39 +1,32 @@
-<div align="center">
+<img src="./banner.png" alt="Pixel art coding desk" width="100%" />
 
-<img src="./banner.png" alt="eeç — Ertuğrul Esat Çakıroğlu, Computer Science Student and Designer" width="100%" />
+# Ertuğrul Esat Çakıroğlu
 
-**Ertuğrul Esat Çakıroğlu**
+**Digital Designer & Developer** · Computer Science student at TU Dortmund  
+Dortmund, Germany
 
-Computer Science Student at TU Dortmund · Designer
+<img src="./assets/terminal.svg" alt="" width="100%" />
 
-[Portfolio ↗](https://eecdesign.de)
+## About Me
 
-</div>
+I design and build web experiences with a focus on interaction, visual detail, and usability. At TU Dortmund, I’m developing my computer science fundamentals. I’m interested in software development and front-end engineering internships.
 
----
+## Tech Stack
 
-###  &nbsp; Terminal — about me
+- **Development** · HTML, CSS, JavaScript for web prototypes · C++ fundamentals
+- **Design** · UI/UX design, interactive prototypes, visual design
+- **Workflow** · Git, GitHub, and AI-assisted ideation and iteration
 
-```text
-eeç@mac ~ % whoami
-  Computer Science Student
-  Digital Designer
-  Based in Germany
+## Selected Projects
 
-eeç@mac ~ % interests
-  Software Development / UI Design / Creative Technology
-```
+### Magnifie
 
-### Toolkit
+A collaborative web experiment built around an interactive lens. The page starts in grayscale, and a WebGL effect reveals color where the pointer moves. The site uses HTML, CSS and JavaScript with no build step or runtime dependencies.
 
-<p>
-<img src="https://skillicons.dev/icons?i=cpp,html,css,git,github,apple&theme=dark" alt="C++, HTML, CSS, Git, GitHub, Apple" />
-</p>
+### GitHub Profile
 
-### Selected work
+A single-column profile with an original pixel art banner and a macOS-inspired terminal header. The layout uses native GitHub Markdown and a theme-aware SVG. [View the source](https://github.com/ertugrulesatcakiroglu/ertugrulesatcakiroglu).
 
-- [eecdesign.de](https://eecdesign.de) — Digital design & web experiences
+## Contact
 
----
-
-<div align="center"><sub>Design. Code. Create.</sub></div>
+[LinkedIn](https://www.linkedin.com/in/eesatcakiroglu/) · [GitHub activity](https://github.com/ertugrulesatcakiroglu?tab=overview#year-list-container)
