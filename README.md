@@ -5,7 +5,7 @@
 **Digital Designer & Developer** · Computer Science student at TU Dortmund  
 Dortmund, Germany
 
-<img src="./assets/terminal.svg" alt="" width="100%" />
+<img src="./assets/terminal.svg" alt="Pixel art terminal window" width="100%" />
 
 ## About Me
 
@@ -29,4 +29,8 @@ A single-column profile with an original pixel art banner and a macOS-inspired t
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/eesatcakiroglu/) · [GitHub activity](https://github.com/ertugrulesatcakiroglu?tab=overview#year-list-container)
+[LinkedIn](https://www.linkedin.com/in/eesatcakiroglu/)
+
+## GitHub Activity
+
+[View my contributions and recent activity](https://github.com/ertugrulesatcakiroglu#js-contribution-activity-description).
