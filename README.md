@@ -1,6 +1,6 @@
 <div align="center">
 
-# eeç.
+<img src="./banner.png" alt="eeç — Ertuğrul Esat Çakıroğlu, Computer Science Student and Designer" width="100%" />
 
 **Ertuğrul Esat Çakıroğlu**
 
