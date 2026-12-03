@@ -1,16 +1,39 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**ertugrulesatcakiroglu/ertugrulesatcakiroglu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# eeç.
 
-Here are some ideas to get you started:
+**Ertuğrul Esat Çakıroğlu**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Computer Science Student at TU Dortmund · Designer
+
+[Portfolio ↗](https://eecdesign.de)
+
+</div>
+
+---
+
+###  &nbsp; Terminal — about me
+
+```text
+eeç@mac ~ % whoami
+  Computer Science Student
+  Digital Designer
+  Based in Germany
+
+eeç@mac ~ % interests
+  Software Development / UI Design / Creative Technology
+```
+
+### Toolkit
+
+<p>
+<img src="https://skillicons.dev/icons?i=cpp,html,css,git,github,apple&theme=dark" alt="C++, HTML, CSS, Git, GitHub, Apple" />
+</p>
+
+### Selected work
+
+- [eecdesign.de](https://eecdesign.de) — Digital design & web experiences
+
+---
+
+<div align="center"><sub>Design. Code. Create.</sub></div>
